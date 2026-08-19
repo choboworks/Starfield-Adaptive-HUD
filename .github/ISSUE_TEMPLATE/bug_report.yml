@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a reproducible problem in Starfield Adaptive HUD
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to provide a complete report.
+  - type: input
+    id: version
+    attributes:
+      label: Adaptive HUD version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Starfield, SFSE, and Address Library versions
+      placeholder: Starfield 1.16.244, SFSE 0.2.21, Address Library matching 1.16.244
+    validations:
+      required: true
+  - type: dropdown
+    id: context
+    attributes:
+      label: UI context
+      options:
+        - Ground HUD
+        - Ship HUD
+        - Combat transition
+        - Notifications or subtitles
+        - Interaction prompt or Quick Container
+        - Hotkey or text entry
+        - Startup or loading
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Load a save...
+        2. Enter...
+        3. Press...
+        4. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: INI configuration
+      render: ini
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant plugin log
+      description: Paste relevant lines from Starfield Adaptive HUD.log. Remove personal paths if present.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification
+      options:
+        - label: I tested with the default INI.
+          required: true
+        - label: I checked whether another HUD or interface mod causes the issue.
+          required: true

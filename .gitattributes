@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.cpp text eol=lf
+*.h text eol=lf
+*.ini text eol=crlf
+*.lua text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+
+*.dll binary
+*.esm binary
+*.pdb binary
+*.zip binary

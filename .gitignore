@@ -1,0 +1,43 @@
+# XMake and native build output
+/build/
+/build-*/
+/.xmake/
+/.vsxmake/
+/compile_commands.json
+*.dll
+*.exp
+*.ilk
+*.lib
+*.obj
+*.pdb
+
+# Game plugins, packaged releases, and local mod-manager output
+*.esm
+*.esp
+*.esl
+*.ba2
+*.zip
+
+# .NET output from local support tools
+**/bin/
+**/obj/
+
+# IDEs and editors
+/.vs/
+/.vscode/
+/.idea/
+*.sln
+*.suo
+*.user
+*.userosscache
+
+# Logs, crash reports, and local diagnostics
+*.log
+*.dmp
+*.mdmp
+/Crashlogs/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
