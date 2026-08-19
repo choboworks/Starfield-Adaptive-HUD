@@ -86,11 +86,6 @@ Data/
 
 Launch Starfield through `sfse_loader.exe`.
 
-> [!WARNING]
-> Remove the old pre-release `StarfieldImmersiveHUD.dll` and
-> `StarfieldImmersiveHUD.ini` before installing version 1.0.0. Never load the
-> old and renamed plugins together.
-
 ## Configuration
 
 Edit `Data/SFSE/Plugins/StarfieldAdaptiveHUD.ini` before starting the game.
